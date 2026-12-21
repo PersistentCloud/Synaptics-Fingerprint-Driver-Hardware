@@ -69,6 +69,8 @@ gboolean syna_sensor_reboot(SynaTls *tls);
 
 gboolean syna_sensor_glow_start(SynaTls *tls, GError **error);
 gboolean syna_sensor_glow_end(SynaTls *tls, GError **error);
+void syna_sensor_get_glow_start_cmd(const uint8_t **out, size_t *out_len);
+void syna_sensor_get_glow_end_cmd(const uint8_t **out, size_t *out_len);
 
 gboolean syna_sensor_capture(SynaSensor *s, SynaCaptureMode mode,
                              SynaFingerStatusCallback status_callback,
