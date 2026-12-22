@@ -63,6 +63,8 @@ void syna_sensor_init(SynaSensor *s, SynaTls *tls, const SynaPidBlobs *blobs,
                       uint16_t vid, uint16_t pid, const char *serial);
 void syna_sensor_clear(SynaSensor *s);
 
+gboolean syna_clean_slate_valid(const uint8_t *hdr, size_t hdr_len,
+                                const uint8_t *img, size_t img_len);
 gboolean syna_sensor_get_rom_info(SynaTls *tls, SynaRomInfo *out, GError **error);
 gboolean syna_sensor_open(SynaSensor *s, GError **error);
 gboolean syna_sensor_reboot(SynaTls *tls);
